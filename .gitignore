@@ -1,0 +1,25 @@
+# 환경변수 & 인증
+.env
+credentials.json
+*.json
+
+# DB & 출력
+*.db
+output/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
